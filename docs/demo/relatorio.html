@@ -1,0 +1,63 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Infraestrutura Escolar em R</title>
+<style>body{font:16px/1.55 system-ui;color:#183447;margin:2rem auto;padding:0 1rem;max-width:1050px}header{background:#edf6f8;border-radius:16px;padding:1.3rem}img{max-width:100%}a{color:#18558b}.scroll{overflow:auto}table{border-collapse:collapse;font-size:.9rem}th,td{border:1px solid #b7cbd4;padding:.45rem;text-align:left}thead{background:#edf6f8}</style>
+<body><header><h1>Infraestrutura Escolar em R</h1>
+<p>DEMONSTRAÇÃO SINTÉTICA · NÃO REPRESENTA ESCOLAS REAIS</p>
+<p>Em quais grupos de escolas públicas as carências de infraestrutura se acumulam?</p>
+</header>
+<main><h2>Resultado</h2>
+<p>No recorte lido: 14 escolas públicas ativas; 13 com resposta nos três itens. Entre as válidas, 4 acumulam carências.</p>
+<p>Fixture usada em testes. Nenhuma conclusão territorial.</p>
+<img src="comparacao.svg" alt="Comparação, por região, do percentual urbano e rural de escolas com duas ou três carências. Valores na tabela abaixo.">
+<h2>Indicadores e denominadores</h2><div class="scroll"><table><thead><tr>
+<th scope="col">Região</th><th scope="col">Localização</th><th scope="col">Indicador</th><th scope="col">Escolas</th><th scope="col">Válidas</th><th scope="col">Carência</th><th scope="col">Sem info</th><th scope="col">Taxa (%)</th><th scope="col">Cobertura (%)</th>
+</tr></thead><tbody>
+<tr><th scope="row">Brasil</th><td>Total</td><td>Sem água potável</td><td>14</td><td>13</td><td>4</td><td>1</td><td>30,8</td><td>92,9</td></tr>
+<tr><th scope="row">Brasil</th><td>Total</td><td>Sem esgotamento sanitário</td><td>14</td><td>14</td><td>6</td><td>0</td><td>42,9</td><td>92,9</td></tr>
+<tr><th scope="row">Brasil</th><td>Total</td><td>Sem acesso à internet</td><td>14</td><td>14</td><td>4</td><td>0</td><td>28,6</td><td>92,9</td></tr>
+<tr><th scope="row">Brasil</th><td>Total</td><td>2 ou 3 carências</td><td>14</td><td>13</td><td>4</td><td>1</td><td>30,8</td><td>92,9</td></tr>
+<tr><th scope="row">Norte</th><td>Urbana</td><td>Sem água potável</td><td> 2</td><td> 2</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Norte</th><td>Urbana</td><td>Sem esgotamento sanitário</td><td> 2</td><td> 2</td><td>1</td><td>0</td><td>50,0</td><td>100,0</td></tr>
+<tr><th scope="row">Norte</th><td>Urbana</td><td>Sem acesso à internet</td><td> 2</td><td> 2</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Norte</th><td>Urbana</td><td>2 ou 3 carências</td><td> 2</td><td> 2</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Norte</th><td>Rural</td><td>Sem água potável</td><td> 3</td><td> 2</td><td>1</td><td>1</td><td>50,0</td><td>66,7</td></tr>
+<tr><th scope="row">Norte</th><td>Rural</td><td>Sem esgotamento sanitário</td><td> 3</td><td> 3</td><td>3</td><td>0</td><td>100,0</td><td>66,7</td></tr>
+<tr><th scope="row">Norte</th><td>Rural</td><td>Sem acesso à internet</td><td> 3</td><td> 3</td><td>2</td><td>0</td><td>66,7</td><td>66,7</td></tr>
+<tr><th scope="row">Norte</th><td>Rural</td><td>2 ou 3 carências</td><td> 3</td><td> 2</td><td>2</td><td>1</td><td>100,0</td><td>66,7</td></tr>
+<tr><th scope="row">Nordeste</th><td>Urbana</td><td>Sem água potável</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Nordeste</th><td>Urbana</td><td>Sem esgotamento sanitário</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Nordeste</th><td>Urbana</td><td>Sem acesso à internet</td><td> 1</td><td> 1</td><td>1</td><td>0</td><td>100,0</td><td>100,0</td></tr>
+<tr><th scope="row">Nordeste</th><td>Urbana</td><td>2 ou 3 carências</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Nordeste</th><td>Rural</td><td>Sem água potável</td><td> 2</td><td> 2</td><td>1</td><td>0</td><td>50,0</td><td>100,0</td></tr>
+<tr><th scope="row">Nordeste</th><td>Rural</td><td>Sem esgotamento sanitário</td><td> 2</td><td> 2</td><td>1</td><td>0</td><td>50,0</td><td>100,0</td></tr>
+<tr><th scope="row">Nordeste</th><td>Rural</td><td>Sem acesso à internet</td><td> 2</td><td> 2</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Nordeste</th><td>Rural</td><td>2 ou 3 carências</td><td> 2</td><td> 2</td><td>1</td><td>0</td><td>50,0</td><td>100,0</td></tr>
+<tr><th scope="row">Sudeste</th><td>Urbana</td><td>Sem água potável</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Sudeste</th><td>Urbana</td><td>Sem esgotamento sanitário</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Sudeste</th><td>Urbana</td><td>Sem acesso à internet</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Sudeste</th><td>Urbana</td><td>2 ou 3 carências</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Sudeste</th><td>Rural</td><td>Sem água potável</td><td> 1</td><td> 1</td><td>1</td><td>0</td><td>100,0</td><td>100,0</td></tr>
+<tr><th scope="row">Sudeste</th><td>Rural</td><td>Sem esgotamento sanitário</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Sudeste</th><td>Rural</td><td>Sem acesso à internet</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Sudeste</th><td>Rural</td><td>2 ou 3 carências</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Sul</th><td>Urbana</td><td>Sem água potável</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Sul</th><td>Urbana</td><td>Sem esgotamento sanitário</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Sul</th><td>Urbana</td><td>Sem acesso à internet</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Sul</th><td>Urbana</td><td>2 ou 3 carências</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Sul</th><td>Rural</td><td>Sem água potável</td><td> 1</td><td> 1</td><td>1</td><td>0</td><td>100,0</td><td>100,0</td></tr>
+<tr><th scope="row">Sul</th><td>Rural</td><td>Sem esgotamento sanitário</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Sul</th><td>Rural</td><td>Sem acesso à internet</td><td> 1</td><td> 1</td><td>1</td><td>0</td><td>100,0</td><td>100,0</td></tr>
+<tr><th scope="row">Sul</th><td>Rural</td><td>2 ou 3 carências</td><td> 1</td><td> 1</td><td>1</td><td>0</td><td>100,0</td><td>100,0</td></tr>
+<tr><th scope="row">Centro-Oeste</th><td>Urbana</td><td>Sem água potável</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Centro-Oeste</th><td>Urbana</td><td>Sem esgotamento sanitário</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Centro-Oeste</th><td>Urbana</td><td>Sem acesso à internet</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Centro-Oeste</th><td>Urbana</td><td>2 ou 3 carências</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Centro-Oeste</th><td>Rural</td><td>Sem água potável</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Centro-Oeste</th><td>Rural</td><td>Sem esgotamento sanitário</td><td> 1</td><td> 1</td><td>1</td><td>0</td><td>100,0</td><td>100,0</td></tr>
+<tr><th scope="row">Centro-Oeste</th><td>Rural</td><td>Sem acesso à internet</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+<tr><th scope="row">Centro-Oeste</th><td>Rural</td><td>2 ou 3 carências</td><td> 1</td><td> 1</td><td>0</td><td>0</td><td>0,0</td><td>100,0</td></tr>
+</tbody></table></div><h2>Método e limites</h2>
+<p>Carência acumulada = pelo menos duas respostas de ausência nos três itens: água potável, esgotamento sanitário e internet. A taxa composta usa apenas escolas com os três itens respondidos; cada taxa individual usa os válidos daquele item.</p>
+<p>A análise é descritiva e histórica. Não mede qualidade da água, velocidade da internet, causalidade nem substitui verificação de campo. Ausência de resposta não é ausência de infraestrutura.</p>
+<p>Arquivo lido: fixture.csv. Base criada para testes.</p>
+<p><a href="resumo.csv">Resumo (CSV)</a> · <a href="comparacao.csv">Comparação (CSV)</a> · <a href="qualidade.csv">Qualidade (CSV)</a></p></main></body></html>

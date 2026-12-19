@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 510" role="img" aria-labelledby="t d">
+<title id="t">Escolas com duas ou três carências, por região</title>
+<desc id="d">Barras para as taxas urbana e rural. A tabela no relatório contém os valores e denominadores.</desc>
+<style>text{font:15px system-ui,sans-serif;fill:#183447}.h{font-weight:700;font-size:25px}.k{font-size:13px}</style>
+<rect width="850" height="510" rx="16" fill="#f2f7fa"/>
+<text x="25" y="44" class="h">Onde duas ou três carências se acumulam?</text>
+<text x="25" y="70" class="k">DEMONSTRAÇÃO SINTÉTICA · NÃO REPRESENTA ESCOLAS REAIS</text>
+<rect x="25" y="88" width="16" height="12" fill="#00796b"/>
+<text x="48" y="99" class="k">Urbana</text>
+<rect x="123" y="88" width="16" height="12" fill="#225ea8"/>
+<text x="147" y="99" class="k">Rural</text>
+<text x="25" y="173" class="">Norte</text>
+<text x="174" y="172" class="k">0,0%</text>
+<rect x="167" y="181" width="540" height="15" rx="3" fill="#225ea8"/>
+<text x="714" y="193" class="k">100,0%</text>
+<text x="25" y="233" class="">Nordeste</text>
+<text x="174" y="232" class="k">0,0%</text>
+<rect x="167" y="241" width="270" height="15" rx="3" fill="#225ea8"/>
+<text x="444" y="253" class="k">50,0%</text>
+<text x="25" y="293" class="">Sudeste</text>
+<text x="174" y="292" class="k">0,0%</text>
+<text x="174" y="313" class="k">0,0%</text>
+<text x="25" y="353" class="">Sul</text>
+<text x="174" y="352" class="k">0,0%</text>
+<rect x="167" y="361" width="540" height="15" rx="3" fill="#225ea8"/>
+<text x="714" y="373" class="k">100,0%</text>
+<text x="25" y="413" class="">Centro-Oeste</text>
+<text x="174" y="412" class="k">0,0%</text>
+<text x="174" y="433" class="k">0,0%</text>
+<text x="25" y="480" class="k">Denominador: escolas com resposta nos três indicadores. n/d: sem dados.</text>
+</svg>

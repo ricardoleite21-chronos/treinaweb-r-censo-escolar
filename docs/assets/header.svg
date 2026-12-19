@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 239" role="img" aria-labelledby="titulo desc">
+ <title id="titulo">Infraestrutura Escolar em R</title>
+ <desc id="desc">Estudo autoral de ciência de dados, com foco nas diferenças entre escolas urbanas e rurais.</desc>
+ <defs><linearGradient id="g"><stop stop-color="#081d2e"/><stop offset="1" stop-color="#123e50"/></linearGradient></defs>
+ <rect width="1080" height="239" rx="20" fill="url(#g)"/>
+ <path d="M0 178 Q260 135 495 194 T1080 164 V218 Q1080 239 1060 239 H20 Q0 239 0 218Z" fill="#ffffff" opacity=".05"/>
+ <text x="48" y="56" fill="#81e6ce" font-family="sans-serif" font-weight="700" font-size="14" letter-spacing="3">PORTFÓLIO | CIÊNCIA DE DADOS</text>
+ <text x="46" y="119" fill="#fff" font-family="sans-serif" font-weight="750" font-size="49">Infraestrutura Escolar em R</text>
+ <text x="48" y="160" fill="#cde5ec" font-family="sans-serif" font-size="22">Água potável, esgotamento sanitário e internet nas escolas públicas</text>
+ <text x="48" y="207" fill="#a9e4d9" font-family="sans-serif" font-size="15">CENSO ESCOLAR 2023   /   COMPARAÇÃO URBANA E RURAL</text>
+</svg>
